@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# local database (created on first run)
+database/*.db
+
+# generated exports
+*.csv
+!data/dataset.csv

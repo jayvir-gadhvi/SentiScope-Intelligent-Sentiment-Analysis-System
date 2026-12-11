@@ -1,0 +1,370 @@
+The meeting is scheduled for Monday at ten in the morning.
+The train leaves the station at six forty-five.
+The report contains three tables and two charts.
+The office is on the fourth floor of the building.
+The package arrived on Tuesday as planned.
+The store opens at nine and closes at eight.
+The file is saved in the shared folder.
+The laptop has sixteen gigabytes of memory and a solid state drive.
+The room holds about forty people.
+The bus route stops near the main gate.
+The document has four sections and an appendix.
+The server runs on port eight thousand.
+The class starts at eleven and ends at half past twelve.
+The invoice number is on the top right corner.
+The company has offices in Pune and Bengaluru.
+The shipment left the warehouse yesterday evening.
+The switch is next to the door on the left.
+The database stores one record for each user.
+The form has a name field and an email field.
+The project deadline is the last Friday of the month.
+The printer is connected to the network cable.
+The library has three floors and a reading room.
+The bus arrives every twenty minutes.
+The file size is about two megabytes.
+The meeting room is booked from two to three.
+The phone has a six inch display.
+The building has two lifts and a staircase.
+The train stops at four stations before the city.
+The order number starts with the letters RS.
+The application window opens on the first of June.
+The chart shows the number of sales per month.
+The laptop battery lasts about six hours.
+The classroom has twenty desks and a projector.
+The report was sent to all team members.
+The payment was made by bank transfer.
+The temperature in the room is twenty-four degrees.
+The road to the airport has two lanes.
+The instructions are printed on the back of the box.
+The table has four columns and twelve rows.
+The website loads in about two seconds.
+The ticket counter opens at seven.
+The office address is on the first page of the document.
+The system stores the logs for thirty days.
+The app has a search bar at the top.
+The department has twelve employees.
+The parcel weighs about two kilograms.
+The company started in two thousand and fourteen.
+The train journey takes two hours.
+The city is on the bank of a river.
+The data file has a header row.
+The session lasts forty-five minutes.
+The assembly line has three stations.
+The laptop is connected to the power supply.
+The monthly report is due on Friday.
+The parking area opens at eight.
+The workshop is in the computer lab.
+The shopping list has milk, rice and bread.
+The form must be signed before submission.
+The shop is on the ground floor.
+The keys are in the drawer near the window.
+The screen resolution is 1920 by 1080 pixels.
+The course has six modules and a final test.
+The bus ticket costs twenty rupees.
+The office closes for the holiday on Thursday.
+The software version is 2.4.1.
+The graph starts at zero and ends at one hundred.
+The machine runs for eight hours a day.
+The colour of the folder is blue.
+The email was sent at seven in the evening.
+The printer uses A4 paper.
+The branch is open from Monday to Saturday.
+The notebook has two hundred pages.
+The team meets every Wednesday afternoon.
+The file path is documents reports sales.
+The car covers about fifteen kilometres per litre.
+The store has two floors and a lift.
+The teacher marked the papers on Sunday.
+The app was updated to version three.
+The meeting notes are in the shared drive.
+The bag has two pockets and a zip.
+The flight departs at nine fifteen.
+The account balance is shown on the screen.
+The cable connects the monitor to the laptop.
+The office is closed on public holidays.
+The coffee machine is in the pantry.
+The data was collected over six months.
+The report has a summary and a conclusion.
+The delivery takes three working days.
+The book has twelve chapters.
+The cabinet is next to the entrance.
+The password must contain eight characters.
+The lab has thirty computers.
+The invoice was paid on the same day.
+The train platform changed to number three.
+The chart uses two colours for the bars.
+The document was saved in PDF format.
+The shop accepts cards and cash.
+The train was moved to track four.
+The district has four schools and one college.
+The mobile app has three tabs.
+The user must enter a mobile number to log in.
+The list contains twenty items.
+The switch box is on the wall.
+The station has two platforms.
+The form asks for the address and the pin code.
+The report covers the period from January to March.
+The laptop was bought last year.
+The plan has four steps.
+The machine stops after every hundred units.
+The meeting was moved to room two.
+The file is stored on the local drive.
+The diagram shows three boxes and two arrows.
+The class has a break at noon.
+The shop is next to the bank.
+The router is on the top shelf.
+The company pays salaries on the first of the month.
+The website has a contact page.
+The project folder holds the source files.
+The server starts at boot.
+The office has four meeting rooms.
+The list of names is sorted alphabetically.
+The bus left the depot at five.
+The screen shows the time and the date.
+The table is in the second section of the report.
+The keyboard has one hundred and four keys.
+The library allows four books at a time.
+The data set has two thousand rows.
+The factory produces about five hundred units a day.
+The file was opened in a text editor.
+The paper is on the desk near the window.
+The training session is on Saturday.
+The water supply resumes at six in the morning.
+The map shows the route through the city.
+The coach arrives at the bus stand.
+The report was printed in black and white.
+The phone number is on the business card.
+The classes are held in the morning.
+The storeroom is behind the office.
+The delivery address is printed on the label.
+The document is two pages long.
+The light is switched off at night.
+The catalog lists ten products.
+The course fee is five thousand rupees.
+The exam centre is in the school building.
+The account has two users with edit access.
+The form has a dropdown list of five options.
+The machine is cleaned every day.
+The sign is above the entrance.
+The bus stop is fifty metres from the gate.
+The report includes a list of references.
+The clock on the wall shows the wrong time.
+The laptop needs a software update.
+The office layout changed last month.
+The school has a playground and a library.
+The train door closes before departure.
+The list is sorted by date.
+The application form has three sections.
+The receipt shows the item and the price.
+The building has a generator for power cuts.
+The file names follow a simple pattern.
+The road was repaired last week.
+The team uses a shared calendar.
+The shop has a delivery service.
+The kitchen has two taps.
+The system sends a message when the job finishes.
+The list of teams is on the notice board.
+The exam has fifty questions.
+The printout is on the table.
+The laptop screen measures fifteen inches.
+The gate closes at ten at night.
+The projector is connected through a cable.
+The customer must enter the order number.
+The report has a title page.
+The station road has a new footpath.
+The unit of measure is kilogram.
+The meeting had eight members.
+The mobile phone was released in March.
+The data sheet lists the specifications.
+The street light is on the corner.
+The hall has seating for two hundred people.
+The document was shared as a link.
+The shops close on Sunday.
+The page has two images and one table.
+The chart shows the values for four months.
+The office has a backup power line.
+The parcel was handed to the security desk.
+The class has twenty-two students.
+The plan lists the tasks in order.
+The printer is out of paper.
+The bus pass is valid for one year.
+The app keeps the last five searches.
+The file was copied to the pen drive.
+The meeting started at the scheduled time.
+The bank is opposite the post office.
+The manual has a picture for each step.
+The download took four minutes.
+The room temperature is set to twenty-two degrees.
+The list shows the names in two columns.
+The train coach has air conditioning.
+The system keeps a copy of every message.
+The form is available at the counter.
+The report was submitted through the portal.
+The timetable is on the first page.
+The shop stocks three brands of rice.
+The container holds two litres.
+The plant is on the windowsill.
+The office has a visitor register.
+The cable is one metre long.
+The chart has a label for each bar.
+The data is stored on the server.
+The package was scanned at the gate.
+The laptop was formatted yesterday.
+The course has two practical sessions.
+The device connects through Wi-Fi.
+The page has a link to the guidelines.
+The bus reached the station on time.
+The report shows the monthly totals.
+The file was renamed before upload.
+The class was moved to the second floor.
+The office has a small kitchen area.
+The paper is two columns wide.
+The monitor is on the left side of the desk.
+The sheet has a formula in the last cell.
+The parcel label shows the pin code.
+The students must submit the form by Friday.
+The list contains both names and numbers.
+The sample was tested in the lab.
+The store has a parking area at the back.
+The company was registered in the same city.
+The software runs on both Windows and Linux.
+The document is available in two languages.
+The meeting room has a whiteboard and a screen.
+The form asks for the date of birth.
+The truck reaches the warehouse at noon.
+The catalogue is updated every year.
+The note is on the fridge door.
+The system checks the password before login.
+The report lists the errors found in the test.
+The room has two windows and one door.
+The bus seat number is printed on the ticket.
+The file was uploaded to the cloud.
+The class had a quiz in the last period.
+The diagram is on page four.
+The device charges in about two hours.
+The shop is closed for repairs.
+The bank branch has four counters.
+The software update takes ten minutes.
+The table shows the results of the test.
+The printer is shared by three computers.
+The folder has five files and one image.
+The address is on the envelope.
+The entry gate is open till nine.
+The document was signed by the manager.
+The data was entered in the system.
+The trains run every hour.
+The room has a fan and a light.
+The list includes two phone numbers.
+The report was reviewed by two people.
+The laptop is on the table near the window.
+The shop has a return counter at the entrance.
+The order was placed on Saturday.
+The class timetable changed this week.
+The chart shows two lines and a legend.
+The machine needs an oil change.
+The file was compressed before sending.
+The building was painted last year.
+The library closes at seven.
+The form has a box for the signature.
+The parcel was delivered to the reception.
+The office has a water cooler.
+The screen is set to low brightness.
+The schedule lists four sessions.
+The paper has a header and a footer.
+The train has twelve coaches.
+The notice is on the main board.
+The software keeps a record of every change.
+The shop assistant gave the receipt.
+The keys are labelled with numbers.
+The data was exported to a spreadsheet.
+The course starts in the first week of July.
+The exam hall has thirty seats.
+The report has a table of contents.
+The light in the corridor is off.
+The system accepts both uppercase and lowercase input.
+The parcel is at the courier office.
+The bus route was changed last month.
+The document has two signatures.
+The streets are named by number.
+The file is about four hundred kilobytes.
+The students were given a printed sheet.
+The hotel has twenty rooms.
+The laptop has two USB ports.
+The result is displayed on the screen.
+The order was shipped in two parts.
+The shop opens after the festival.
+The report contains a list of figures.
+The class was held in the library.
+The office moved to the second block.
+The device was switched off before cleaning.
+The page has a search box.
+The ticket was booked online.
+The water tank is on the roof.
+The folder is shared with the team.
+The file can be opened in any browser.
+The schedule was sent by email.
+The printer queue has two jobs.
+The chart is in the appendix.
+The shop has a small counter for payments.
+The report was saved with a date in the name.
+The train was late by ten minutes.
+The department moved the desk to the corner.
+The form needs a photo and a signature.
+The invoice lists the items in a table.
+The laptop fan runs when the load is high.
+The bus takes the highway route.
+The document uses one font and one size.
+The keys are handed over at the desk.
+The data table has two columns.
+The class has a test every month.
+The office has a small storeroom.
+The report shows the data for the last quarter.
+The parcel reached the city hub.
+The system asks for the password again.
+The list of holidays is on the notice board.
+The shop has three counters.
+The building has a fire exit at the back.
+The file was opened in a new tab.
+The device has a reset button at the back.
+The train arrives at platform two.
+The document is ready for printing.
+The fee can be paid at the counter.
+The session was recorded for the students.
+The chart uses a single colour.
+The laptop is charging on the desk.
+The report was filed in the records room.
+The meeting was held in the morning.
+The bus ticket machine takes coins.
+The table lists the names in order.
+The file was saved with the same name.
+The page has a link at the bottom.
+The office chair is at the third desk.
+The class was cancelled for the day.
+The data was checked before upload.
+The shop has a board with the prices.
+The machine prints forty pages a minute.
+The packet contains twelve items.
+The report was sent for approval.
+The lamp is on the side table.
+The system shows the status of each job.
+The library has a separate reading area.
+The form was filled in blue ink.
+The train stopped for five minutes.
+The list was pasted into the document.
+The website shows the office address.
+The file has a backup copy on the drive.
+The team met at the cafeteria.
+The order form has three copies.
+The cable is plugged into the second port.
+The meeting was recorded on the office laptop.
+The water bill is due next week.
+The class has a practical exam in the lab.
+The report describes the process in steps.
+The device shows the battery level.
+The shop starts the day at nine.
+The list is printed on both sides.
+The folder contains the model files.
+The document was converted to PDF.
+The machine is switched on at eight.
+The bus has fifty seats.
+The report has an appendix with the raw data.

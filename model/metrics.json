@@ -1,0 +1,65 @@
+{
+  "model": "TF-IDF (max_features=5000, ngram_range=(1,2)) + LogisticRegression",
+  "dataset": {
+    "rows": 3464,
+    "train_rows": 2771,
+    "test_rows": 693,
+    "class_counts": {
+      "negative": 1492,
+      "positive": 1490,
+      "neutral": 482
+    },
+    "sources": {
+      "imdb": 996,
+      "yelp": 996,
+      "amazon": 990,
+      "curated": 482
+    },
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "accuracy": 0.8326,
+  "classification_report": {
+    "negative": {
+      "precision": 0.8,
+      "recall": 0.8294,
+      "f1-score": 0.8144,
+      "support": 299
+    },
+    "neutral": {
+      "precision": 0.95,
+      "recall": 0.9896,
+      "f1-score": 0.9694,
+      "support": 96
+    },
+    "positive": {
+      "precision": 0.8269,
+      "recall": 0.7852,
+      "f1-score": 0.8055,
+      "support": 298
+    }
+  },
+  "macro_f1": 0.8631,
+  "confusion_matrix": [
+    [
+      248,
+      2,
+      49
+    ],
+    [
+      1,
+      95,
+      0
+    ],
+    [
+      61,
+      3,
+      234
+    ]
+  ]
+}
