@@ -1,4 +1,4 @@
-# SentiScope
+# SentiScope — Intelligent Sentiment Analysis System
 
 A compact sentiment analysis mini-project. Paste a sentence, a review or a
 paragraph and the trained model classifies it as **Positive**, **Negative** or
